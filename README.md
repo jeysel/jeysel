@@ -3,7 +3,7 @@
 
 Sou **Analytics Engineer** com uma trajetória sólida em **Produto, Arquitetura e Integrações**, atuando em sistemas financeiros e governamentais de alta complexidade. Minha especialidade é transformar necessidades de negócio em soluções escaláveis, orientadas a dados e alinhadas à arquitetura corporativa.
 
-Trago uma combinação rara de experiência técnica, visão de produto e domínio profundo de processos públicos e financeiros — o que me permite atuar como ponte entre **negócio, engenharia e arquitetura**.
+Trago uma combinação rara de experiência técnica, visão de produto e domínio profundo de processos públicos e financeiros — atuando como ponte entre **negócio, engenharia e arquitetura**.
 
 ---
 
@@ -26,7 +26,8 @@ Java • Java EE • C# • .NET • Python • REST APIs
 SQL avançado • Modelagem de dados • Pipelines • ETL • Transformações • Datastage
 
 ### **Arquitetura & Integrações**
-Eventos • Microserviços • API Gateway • OAuth 2.0 • Webhooks • Batch • Resiliência (Circuit Breaker, Retry)
+Eventos • Microserviços • API Gateway • OAuth 2.0 • Webhooks • Batch  
+Resiliência (Circuit Breaker, Retry)
 
 ### **Bancos de Dados**
 Oracle • SQL Server • Sybase
