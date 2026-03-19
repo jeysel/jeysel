@@ -1,19 +1,19 @@
 # 👋 Olá, eu sou o Jeysel  
 ### Analytics Engineer | Produto & Arquitetura | Integrações Complexas | GovTech & Financeiro
 
-Atuo como **Analytics Engineer** com uma trajetória sólida em **Produto, Arquitetura e Integrações**, unindo visão de negócio, engenharia de dados e decisões técnicas para construir soluções escaláveis, resilientes e orientadas a dados.
+Sou **Analytics Engineer** com uma trajetória sólida em **Produto, Arquitetura e Integrações**, atuando em sistemas financeiros e governamentais de alta complexidade. Minha especialidade é transformar necessidades de negócio em soluções escaláveis, orientadas a dados e alinhadas à arquitetura corporativa.
 
-Minha carreira foi moldada em ambientes de alta complexidade — previdência privada, gestão fiscal, contabilidade pública e ERP governamental — sempre atuando como ponte entre **negócio, arquitetura e engenharia**.
+Trago uma combinação rara de experiência técnica, visão de produto e domínio profundo de processos públicos e financeiros — o que me permite atuar como ponte entre **negócio, engenharia e arquitetura**.
 
 ---
 
 ## 🎯 Sobre mim
-- Traduzo necessidades de negócio em soluções técnicas claras e escaláveis  
-- Trabalho com integrações complexas (APIs, eventos, batch, webhooks, OAuth)  
-- Tenho forte experiência em sistemas governamentais e financeiros  
-- Atuo com discovery, priorização e decisões de produto  
-- Tenho domínio profundo de regras legais (8.666/93, 4.320/64, PPA/LDO/LOA)  
-- Sou orientado a dados, confiabilidade e clareza técnica  
+- Traduzo regras de negócio complexas em soluções técnicas claras e escaláveis  
+- Atuo com integrações robustas (APIs, eventos, batch, webhooks, OAuth)  
+- Forte experiência em sistemas governamentais, financeiros e previdenciários  
+- Trabalho com discovery, priorização e decisões de produto  
+- Domínio profundo de legislação pública (8.666/93, 4.320/64, PPA/LDO/LOA)  
+- Foco em confiabilidade, clareza técnica e engenharia orientada a valor  
 
 ---
 
@@ -46,17 +46,17 @@ Repositório principal onde desenvolvo práticas de **Analytics Engineering**, c
 - Modelagem de dados (staging, core, marts)
 - Pipelines de transformação
 - SQL avançado
-- Python para dados
+- Python aplicado a dados
 - Boas práticas de organização e versionamento
 
 📁 **Módulos principais**  
-- SQL avançado  
-- Python aplicado a dados  
-- Estatística  
-- Machine Learning  
-- Engenharia de Dados  
-- Analytics Engineering  
-- Projetos integrados (ciclo completo)
+- [SQL Avançado](https://github.com/jeysel/Analytics-Engineer/tree/main/02%20-%20SQL)  
+- [Python para Dados](https://github.com/jeysel/Analytics-Engineer/tree/main/03%20-%20Python)  
+- [Estatística](https://github.com/jeysel/Analytics-Engineer/tree/main/04%20-%20Estat%C3%ADstica)  
+- [Machine Learning](https://github.com/jeysel/Analytics-Engineer/tree/main/05%20-%20Machine%20Learning)  
+- [Engenharia de Dados](https://github.com/jeysel/Analytics-Engineer/tree/main/07%20-%20Engenharia%20de%20Dados)  
+- [Analytics Engineering](https://github.com/jeysel/Analytics-Engineer/tree/main/08%20-%20Analytics%20Engineering)  
+- [Projetos Integrados](https://github.com/jeysel/Analytics-Engineer/tree/main/09%20-%20Projetos)
 
 ---
 
