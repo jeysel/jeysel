@@ -50,6 +50,60 @@ Minha carreira foi moldada em ambientes de alta complexidade — previdência pr
 - Ownership end-to-end (descoberta → entrega)
 
 ---
+## 🚀 Projetos em Destaque
+
+### 🔹 Analytics Engineer — Estruturação Completa de Pipelines e Modelagem
+Repositório principal onde desenvolvo práticas de **Analytics Engineering**, cobrindo:
+- Modelagem de dados (staging, core, marts)
+- Pipelines de transformação
+- SQL avançado
+- Python para dados
+- Boas práticas de organização e versionamento
+
+📁 **Módulos principais**
+- SQL avançado  
+- Python aplicado a dados  
+- Estatística  
+- Machine Learning  
+- Engenharia de Dados  
+- Analytics Engineering  
+- Projetos integrados (ciclo completo)
+
+---
+
+### 🔹 Projetos Integrados (Casos Reais)
+Casos completos que simulam cenários reais de engenharia e analytics:
+- Coleta e preparação de dados  
+- Transformações complexas  
+- Modelagem analítica  
+- Visualização e storytelling  
+- Documentação técnica
+
+📌 **Objetivo:** demonstrar domínio do ciclo completo de dados.
+
+---
+
+### 🔹 SQL Avançado
+Coleção de consultas que demonstram:
+- Janelas analíticas  
+- CTEs encadeadas  
+- Otimização  
+- Transformações para camadas analíticas
+
+📌 **Diferencial:** foco em clareza, performance e boas práticas.
+
+---
+
+### 🔹 Python para Dados
+Scripts e notebooks voltados para:
+- ETL  
+- Limpeza e preparação  
+- Automação  
+- Integração com pipelines
+
+📌 **Diferencial:** código modular e orientado a engenharia.
+
+---
 
 ## 🛠 Tecnologias & Ferramentas
 
