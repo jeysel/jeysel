@@ -17,42 +17,31 @@ Minha carreira foi moldada em ambientes de alta complexidade — previdência pr
 
 ---
 
-## 🏗️ Arquitetura & Engenharia
-- Arquitetura orientada a eventos  
-- Microserviços  
-- API Gateway  
-- Circuit Breaker  
-- Retry Strategies  
-- Webhooks  
-- OAuth 2.0  
-- Integrações assíncronas  
-- Processamento Batch  
-- Integrações gov-to-gov e financeiras (Planetun, Xport/Ebix, Datastage)
+## 🛠 Tech Stack
+
+### **Linguagens & Back-end**
+Java • Java EE • C# • .NET • Python • REST APIs
+
+### **Dados & Analytics Engineering**
+SQL avançado • Modelagem de dados • Pipelines • ETL • Transformações • Datastage
+
+### **Arquitetura & Integrações**
+Eventos • Microserviços • API Gateway • OAuth 2.0 • Webhooks • Batch • Resiliência (Circuit Breaker, Retry)
+
+### **Bancos de Dados**
+Oracle • SQL Server • Sybase
+
+### **Documentação & Design**
+UML • Enterprise Architect • Rational RequisitePro • BDD
+
+### **Ferramentas & Gestão**
+JIRA • PMBOK • Scrum • Git
 
 ---
 
-## 📊 Dados & Analytics Engineering
-- Modelagem de dados (conceitual, lógica, física)  
-- SQL avançado  
-- Ingestão e transformação de dados  
-- Integrações contábeis e financeiras  
-- Suporte a pipelines de dados em sistemas legados e modernos
-
----
-
-## 📦 Produto & Discovery
-- Priorização baseada em impacto  
-- Definição de escopo  
-- Facilitação de cerimônias ágeis  
-- Prototipação funcional (HTML5, AngularJS)  
-- User Stories com critérios BDD  
-- Alinhamento entre negócio, arquitetura e engenharia  
-- Ownership end-to-end (descoberta → entrega)
-
----
 ## 🚀 Projetos em Destaque
 
-### 🔹 Analytics Engineer — Estruturação Completa de Pipelines e Modelagem
+### 🔹 **Analytics Engineer — Estruturação Completa de Pipelines e Modelagem**
 Repositório principal onde desenvolvo práticas de **Analytics Engineering**, cobrindo:
 - Modelagem de dados (staging, core, marts)
 - Pipelines de transformação
@@ -60,7 +49,7 @@ Repositório principal onde desenvolvo práticas de **Analytics Engineering**, c
 - Python para dados
 - Boas práticas de organização e versionamento
 
-📁 **Módulos principais**
+📁 **Módulos principais**  
 - SQL avançado  
 - Python aplicado a dados  
 - Estatística  
@@ -71,56 +60,37 @@ Repositório principal onde desenvolvo práticas de **Analytics Engineering**, c
 
 ---
 
-### 🔹 Projetos Integrados (Casos Reais)
+### 🔹 **Projetos Integrados (Casos Reais)**
 Casos completos que simulam cenários reais de engenharia e analytics:
 - Coleta e preparação de dados  
 - Transformações complexas  
 - Modelagem analítica  
 - Visualização e storytelling  
-- Documentação técnica
+- Documentação técnica  
 
 📌 **Objetivo:** demonstrar domínio do ciclo completo de dados.
 
 ---
 
-### 🔹 SQL Avançado
+### 🔹 **SQL Avançado**
 Coleção de consultas que demonstram:
 - Janelas analíticas  
 - CTEs encadeadas  
 - Otimização  
-- Transformações para camadas analíticas
+- Transformações para camadas analíticas  
 
 📌 **Diferencial:** foco em clareza, performance e boas práticas.
 
 ---
 
-### 🔹 Python para Dados
+### 🔹 **Python para Dados**
 Scripts e notebooks voltados para:
 - ETL  
 - Limpeza e preparação  
 - Automação  
-- Integração com pipelines
+- Integração com pipelines  
 
 📌 **Diferencial:** código modular e orientado a engenharia.
-
----
-
-## 🛠 Tecnologias & Ferramentas
-
-### Back-end & Integrações
-Java • Java EE • .NET • C# • REST APIs • Datastage
-
-### Front-end & Prototipação
-HTML5 • Bootstrap • AngularJS
-
-### Bancos de Dados
-Oracle • SQL Server • Sybase • SQL avançado
-
-### Arquitetura & Documentação
-Enterprise Architect • UML • Rational RequisitePro
-
-### Gestão & Práticas
-JIRA • PMBOK • Scrum • BDD
 
 ---
 
@@ -144,6 +114,12 @@ JIRA • PMBOK • Scrum • BDD
 
 ---
 
-## 📫 Onde me encontrar
+## 📫 Contato
 🔗 **LinkedIn:** https://www.linkedin.com/in/jeysel  
-🐙 **GitHub:** https://github.com/jeysel
+🐙 **GitHub:** https://github.com/jeysel  
+
+---
+
+### ✨ Fechamento
+Sempre aberto a trocar ideias sobre dados, arquitetura, integrações e engenharia.  
+Sinta-se à vontade para explorar meus projetos ou entrar em contato.
