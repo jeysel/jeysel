@@ -41,9 +41,9 @@ Pipeline ELT end-to-end com orquestração via Airflow: Open-Meteo → PostgreSQ
 [ver dashboard →](https://weather.jeysel.dev/)
 
 ### [Aluguel Pinheira](https://aluguelpinheira.com.br)
-Portal de aluguel de temporada em produção (Praia da Pinheira/SC) — Django 5, PostgreSQL, AWS (S3 + CloudFront), Cloudflare. Inclui um boletim semanal de praia gerado por IA (Claude API), com checagem automatizada de sanidade antes de publicar.
+Portal de aluguel de temporada em produção (Praia da Pinheira/SC) com pipeline próprio de dados climáticos — scraper coletando balneabilidade oficial (IMA/SC) e previsão meteorológica (CIRAM/EPAGRI), com série histórica desde 2000. Gera automaticamente boletins semanais, retrospectivas sazonais com estatísticas agregadas por praia (% de balneabilidade, médias de temperatura) e uma página analítica de sazonalidade com décadas de dados. Narrativa de cada relatório via Claude API a partir dos dados computados, com checagem automatizada antes de publicar.
 
-`Django` `PostgreSQL` `AWS` `Claude API`
+`Django` `PostgreSQL` `AWS` `Claude API` `Web Scraping`
 
 [aluguelpinheira.com.br →](https://aluguelpinheira.com.br)
 
