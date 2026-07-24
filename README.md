@@ -14,7 +14,7 @@ Da descoberta de requisitos à entrega de dashboards confiáveis — a mesma dis
 
 **Pipelines & Ingestão** — Airbyte · Airflow · ELT Moderno · Lakehouse · Docker
 
-**Cloud & Infraestrutura** — AWS (Lightsail · S3 · CloudFront) · GCP (BigQuery) · Databricks · Terraform
+**Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Databricks · Terraform · VPS própria (deploy, configuração, segurança)
 
 **Visualização** — Streamlit · Evidence.dev
 
