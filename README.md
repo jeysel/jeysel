@@ -34,9 +34,9 @@ Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — inges
 [ver dashboard →](https://jeysel.github.io/Analytics-Engineer/compras-publicas/)
 
 ### [Weather Analytics](https://github.com/jeysel/weather-analytics)
-Pipeline ELT end-to-end com orquestração via Airflow: Open-Meteo → PostgreSQL → BigQuery → dbt → Streamlit. Cobertura em tempo real para 295 municípios de SC.
+Pipeline ELT de dados meteorológicos da API Open-Meteo para 295 municípios de SC — ingestão diária, modelagem com dbt e dashboard interativo em Streamlit.
 
-`Airflow` `dbt Core` `BigQuery` `Streamlit` `Docker`
+`dbt` `BigQuery` `Streamlit` `Docker`
 
 [ver dashboard →](https://weather.jeysel.dev/)
 
@@ -48,16 +48,15 @@ Portal de aluguel de temporada em produção (Praia da Pinheira/SC) com pipeline
 [aluguelpinheira.com.br →](https://aluguelpinheira.com.br)
 
 ### [Desafio Indicium](https://github.com/jeysel/desafio_indicium) · *projeto de certificação*
-Projeto final da certificação Analytics Engineer pela Indicium.ai — pipeline ELT completo, modelagem Star Schema com dbt Cloud e Databricks, camadas staging → intermediate → marts, testes de qualidade e documentação técnica. Empresa fictícia (Adventure Works).
+Projeto final da certificação Analytics Engineer pela Indicium.ai — pipeline ELT completo, modelagem dimensional com dbt Cloud e Databricks, camadas staging → intermediate → marts, testes de qualidade e documentação técnica. Empresa fictícia (Adventure Works).
 
-`dbt Cloud` `Databricks` `Star Schema` `Data Quality`
+`dbt Cloud` `Databricks` `Modelagem Dimensional` `Data Quality`
 
 ---
 
 ## Outros projetos
 
 - **[Data Warehouse Dimensional](https://github.com/jeysel/data-warehouse)** — Star Schema, SCD Tipo 2/3, ETL automatizado via Stored Procedures, PostgreSQL + Docker.
-- **[Fundos de Investimento](https://github.com/jeysel/fundos-investimento)** — pipeline de dados sobre fundos de investimento brasileiros (CVM), Airflow · Databricks · dbt Core · Looker Studio.
 
 ---
 
@@ -86,4 +85,4 @@ Experiência em sistemas de alta complexidade nos setores:
 
 Portfólio: [jeysel.dev](https://jeysel.dev)
 LinkedIn: [linkedin.com/in/jeyselpachecobastos](https://www.linkedin.com/in/jeyselpachecobastos/)
-E-mail: jeysel@gmail.com
+E-mail: contato@jeysel.dev
