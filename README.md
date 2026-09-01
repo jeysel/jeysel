@@ -14,7 +14,9 @@ Da descoberta de requisitos à entrega de dashboards confiáveis — a mesma dis
 
 **Pipelines & Ingestão** — Airbyte · Airflow · ELT Moderno · Lakehouse · Docker
 
-**Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Databricks · Terraform · VPS própria (deploy, configuração, segurança)
+**Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Databricks · Terraform · VPS própria (k3s, Docker, deploy, CI/CD, segurança)
+
+**Metodologia** — Spec-Driven Development (SDD) em todos os projetos
 
 **Visualização** — Streamlit · Evidence.dev
 
@@ -31,12 +33,12 @@ Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — inges
 
 `dbt` `BigQuery` `Evidence.dev` `Star Schema`
 
-[ver dashboard →](https://jeysel.github.io/Analytics-Engineer/compras-publicas/)
+[ver dashboard →](https://contratos-sc.jeysel.dev)
 
-### [Weather Analytics](https://github.com/jeysel/weather-analytics)
-Pipeline ELT de dados meteorológicos da API Open-Meteo para 295 municípios de SC — ingestão diária, modelagem com dbt e dashboard interativo em Streamlit.
+### [Weather Analytics](https://github.com/jeysel-dev/weather-analytics)
+Pipeline ELT end-to-end com orquestração via Airflow: Open-Meteo → PostgreSQL → BigQuery → dbt → Streamlit. Cobertura em tempo real para 295 municípios de SC.
 
-`dbt` `BigQuery` `Streamlit` `Docker`
+`Airflow` `dbt Core` `BigQuery` `Streamlit` `Docker`
 
 [ver dashboard →](https://weather.jeysel.dev/)
 
@@ -48,15 +50,16 @@ Portal de aluguel de temporada em produção (Praia da Pinheira/SC) com pipeline
 [aluguelpinheira.com.br →](https://aluguelpinheira.com.br)
 
 ### [Desafio Indicium](https://github.com/jeysel/desafio_indicium) · *projeto de certificação*
-Projeto final da certificação Analytics Engineer pela Indicium.ai — pipeline ELT completo, modelagem dimensional com dbt Cloud e Databricks, camadas staging → intermediate → marts, testes de qualidade e documentação técnica. Empresa fictícia (Adventure Works).
+Projeto final da certificação Analytics Engineer pela Indicium.ai — pipeline ELT completo, modelagem Star Schema com dbt Cloud e Databricks, camadas staging → intermediate → marts, testes de qualidade e documentação técnica. Empresa fictícia (Adventure Works).
 
-`dbt Cloud` `Databricks` `Modelagem Dimensional` `Data Quality`
+`dbt Cloud` `Databricks` `Star Schema` `Data Quality`
 
 ---
 
 ## Outros projetos
 
 - **[Data Warehouse Dimensional](https://github.com/jeysel/data-warehouse)** — Star Schema, SCD Tipo 2/3, ETL automatizado via Stored Procedures, PostgreSQL + Docker.
+- **SSO** — autenticação centralizada própria para o ecossistema de projetos (FastAPI, JWT, TOTP/MFA, Nginx `auth_request`), evitando login duplicado por app.
 
 ---
 
@@ -85,4 +88,4 @@ Experiência em sistemas de alta complexidade nos setores:
 
 Portfólio: [jeysel.dev](https://jeysel.dev)
 LinkedIn: [linkedin.com/in/jeyselpachecobastos](https://www.linkedin.com/in/jeyselpachecobastos/)
-E-mail: contato@jeysel.dev
+E-mail: jeysel@gmail.com
