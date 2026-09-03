@@ -18,7 +18,7 @@ Da descoberta de requisitos à entrega de dashboards confiáveis — a mesma dis
 
 **Metodologia** — Spec-Driven Development (SDD) em todos os projetos
 
-**Visualização** — Streamlit · Evidence.dev
+**Visualização** — FastAPI + Jinja2 + ECharts (dashboards próprios) · Looker Studio
 
 **Desenvolvimento Web & Infraestrutura** — Django · FastAPI · PostgreSQL · CI/CD · infraestrutura própria versionada
 
@@ -27,18 +27,18 @@ Da descoberta de requisitos à entrega de dashboards confiáveis — a mesma dis
 ## Projetos em destaque
 
 ### [Compras Públicas SC](https://github.com/jeysel/compras-publicas-sc)
-Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — ingestão, modelagem Star Schema com dbt, BigQuery e dashboard interativo com Evidence.dev.
+Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — ingestão, modelagem Star Schema com dbt, PostgreSQL e dashboard próprio (FastAPI + ECharts).
 
-76 mil contratos · R$ 79,7 bilhões processados · 11 mil fornecedores
+79.637 contratos (2016–2026) · 11.403 fornecedores · 187 órgãos
 
-`dbt` `BigQuery` `Evidence.dev` `Star Schema`
+`dbt` `PostgreSQL` `FastAPI` `Star Schema`
 
 [ver dashboard →](https://contratos-sc.jeysel.dev)
 
 ### [Weather Analytics](https://github.com/jeysel-dev/weather-analytics)
-Pipeline ELT end-to-end com orquestração via Airflow: Open-Meteo → PostgreSQL → BigQuery → dbt → Streamlit. Cobertura em tempo real para 295 municípios de SC.
+Pipeline de dados meteorológicos da API Open-Meteo, com dashboard próprio (FastAPI + ECharts). Série diária desde janeiro/2021 para os 295 municípios de SC — mais de 580 mil registros diários e 6,5 milhões de registros horários.
 
-`Airflow` `dbt Core` `BigQuery` `Streamlit` `Docker`
+`dbt` `BigQuery` `FastAPI` `Docker`
 
 [ver dashboard →](https://weather.jeysel.dev/)
 
