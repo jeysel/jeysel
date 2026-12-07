@@ -1,35 +1,56 @@
 # Jeysel Pacheco Bastos
 
-**Analytics Engineer** · Santa Catarina, Brasil
+**Engenheiro de Requisitos Sênior & Dados · Especificação Verificável para IA (Forward-Deployed)** · Santa Catarina, Brasil
 
-10+ anos em engenharia de requisitos e modelagem de dados transacionais, aplicados hoje em pipelines ELT, modelagem dimensional com dbt e dashboards reais em produção.
+Mais de 20 anos de carreira contínua em sistemas críticos, integrações e modelagem de dados. Transformo regras de negócio complexas e ambiguidade operacional em especificações verificáveis, modelos de dados confiáveis e fluxos com agentes de IA operando sob limites controlados em produção.
 
-Da descoberta de requisitos à entrega de dashboards confiáveis — a mesma disciplina que apliquei por anos em requisitos de sistemas críticos, hoje construindo pipelines e modelos de dados.
+Da descoberta no contexto real de negócio à entrega auditável em produção — conectando Engenharia de Requisitos, Spec-Driven Development (SDD), Engenharia de Dados e execução assistida por agentes.
+
+---
+
+## Como atuo na era da IA
+
+- **Discovery & Regras de Negócio** — imersão no domínio, sistemas legados, integrações e restrições regulatórias para eliminar ambiguidade antes de escrever código.
+- **Especificação Verificável** — requisitos estruturados (EARS/BDD, SDD), critérios de aceite testáveis e escopo fechado legível por humanos e agentes.
+- **Engenharia de Dados & Integrações** — modelagem dimensional (Star Schema), SQL, dbt, pipelines ELT reprodutíveis e APIs resilientes com preservação de histórico.
+- **Execução Assistida com Guardas** — agentes operando sob privilégio mínimo, falha fechada, separação entre execução e validação e suítes automatizadas antes de publicar.
 
 ---
 
 ## Stack
 
-**Analytics Engineering** — dbt · SQL Avançado · Modelagem Dimensional (Star Schema, SCD 1/2/3) · Data Quality
+**Requisitos, Produto & IA** — Engenharia de Requisitos (IREB) · Discovery · EARS / BDD · Spec-Driven Development (SDD) · Guardrails & Validação de Agentes · Claude Code / API
+
+**Engenharia & Modelagem de Dados** — dbt · SQL Avançado · Modelagem Dimensional (Star Schema, SCD 1/2/3) · Data Quality
 
 **Pipelines & Ingestão** — Airbyte · Airflow · ELT Moderno · Lakehouse · Docker
 
-**Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Databricks · Terraform · VPS própria (k3s, Docker, deploy, CI/CD, segurança)
+**Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Databricks · Terraform · Kubernetes (k3s) · CI/CD
 
-**Metodologia** — Spec-Driven Development (SDD) em todos os projetos
-
-**Visualização** — FastAPI + Jinja2 + ECharts (dashboards próprios) · Looker Studio
-
-**Desenvolvimento Web & Infraestrutura** — Django · FastAPI · PostgreSQL · CI/CD · infraestrutura própria versionada
+**Aplicações & Visualização** — Python · FastAPI · Django · PostgreSQL · ECharts
 
 ---
 
-## Projetos em destaque
+## Projetos & Cases em destaque
+
+### [Agente com Limites Verificados](https://jeysel.dev/cases/agente-com-limites-verificados) · *Método & Arquitetura de Agentes*
+Fluxo autônomo de especificação e implementação com agentes de IA sob contenção estrita — privilégio mínimo, proxy de rede controlado, falha fechada, separação entre agente executor e agente validador e suíte automatizada de contenção e mutação antes de qualquer publicação.
+
+`SDD` `AI Agents` `Guardrails` `Testes Automatizados`
+
+[ver case técnico →](https://jeysel.dev/cases/agente-com-limites-verificados)
+
+### [Especificação para Dois Leitores](https://jeysel.dev/cases/especificacao-para-dois-leitores) · *Engenharia de Requisitos para IA*
+Estruturação de especificações que funcionam simultaneamente como contrato de negócio claro para stakeholders humanos e instrução inequívoca, testável e sem falsos positivos para agentes de IA.
+
+`Engenharia de Requisitos` `EARS` `BDD` `SDD`
+
+[ver case técnico →](https://jeysel.dev/cases/especificacao-para-dois-leitores)
 
 ### [Compras Públicas SC](https://github.com/jeysel/compras-publicas-sc)
-Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — ingestão, modelagem Star Schema com dbt, PostgreSQL e dashboard próprio (FastAPI + ECharts).
+Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — ingestão, modelagem Star Schema com dbt, PostgreSQL, auditoria de qualidade e dashboard próprio (FastAPI + ECharts).
 
-79.637 contratos (2016–2026) · 11.403 fornecedores · 187 órgãos
+82.568 contratos (2016–2026) · R$ 52,67 bi auditados · modelagem dimensional em produção
 
 `dbt` `PostgreSQL` `FastAPI` `Star Schema`
 
@@ -43,30 +64,26 @@ Pipeline de dados meteorológicos da API Open-Meteo, com dashboard próprio (Fas
 [ver dashboard →](https://weather.jeysel.dev/)
 
 ### [Aluguel Pinheira](https://aluguelpinheira.com.br)
-Portal de aluguel de temporada em produção (Praia da Pinheira/SC) com pipeline próprio de dados climáticos — scraper coletando balneabilidade oficial (IMA/SC) e previsão meteorológica (CIRAM/EPAGRI), com série histórica desde 2000. Gera automaticamente boletins semanais, retrospectivas sazonais com estatísticas agregadas por praia (% de balneabilidade, médias de temperatura) e uma página analítica de sazonalidade com décadas de dados. Narrativa de cada relatório via Claude API a partir dos dados computados, com checagem automatizada antes de publicar.
+Portal de aluguel de temporada em produção (Praia da Pinheira/SC) com pipeline próprio de dados climáticos — scraper coletando balneabilidade oficial (IMA/SC) e previsão meteorológica (CIRAM/EPAGRI), com série histórica desde 2000. Gera boletins semanais e retrospectivas sazonais com narrativa via Claude API a partir dos dados computados e checagem automatizada antes de publicar.
 
 `Django` `PostgreSQL` `AWS` `Claude API` `Web Scraping`
 
 [aluguelpinheira.com.br →](https://aluguelpinheira.com.br)
 
-### [Desafio Indicium](https://github.com/jeysel/desafio_indicium) · *projeto de certificação*
-Projeto final da certificação Analytics Engineer pela Indicium.ai — pipeline ELT completo, modelagem Star Schema com dbt Cloud e Databricks, camadas staging → intermediate → marts, testes de qualidade e documentação técnica. Empresa fictícia (Adventure Works).
-
-`dbt Cloud` `Databricks` `Star Schema` `Data Quality`
-
 ---
 
 ## Outros projetos
 
+- **[Desafio Indicium](https://github.com/jeysel/desafio_indicium)** — projeto final da certificação Analytics Engineer pela Indicium.ai (dbt Cloud, Databricks, Star Schema, staging → intermediate → marts, testes de qualidade).
 - **[Data Warehouse Dimensional](https://github.com/jeysel/data-warehouse)** — Star Schema, SCD Tipo 2/3, ETL automatizado via Stored Procedures, PostgreSQL + Docker.
-- **SSO** — autenticação centralizada própria para o ecossistema de projetos (FastAPI, JWT, TOTP/MFA, Nginx `auth_request`), evitando login duplicado por app.
+- **SSO** — autenticação centralizada própria para o ecossistema de projetos (FastAPI, JWT, TOTP/MFA, Nginx `auth_request`).
 
 ---
 
 ## Formação & certificações
 
+- Certified Scrum Product Owner® (CSPO®) — Scrum Alliance (2026)
 - Certificação Analytics Engineer — Indicium AI (2026)
-- Certified Scrum Product Owner® (CSPO®) — Scrum Alliance (fev/2026)
 - Certified Professional for Requirements Engineering (CPRE-FL) — IREB
 - Pós-Graduação em Engenharia de Dados (424h) — Faculdade Facint / Data Science Academy
 - Pós-Graduação em Gerenciamento de Projetos — Senac SC / PMI
@@ -75,17 +92,18 @@ Projeto final da certificação Analytics Engineer pela Indicium.ai — pipeline
 
 ## Domínio de negócio
 
-Experiência em sistemas de alta complexidade nos setores:
-- Previdência privada (BrasilPrev / Pisys)
-- Compras e licitações públicas (Lei 8.666/93, 10.520/2002)
-- Gestão fiscal e orçamento público (SIGEF/SC · PPA · LDO · LOA)
+Mais de 20 anos em sistemas críticos e ambientes regulados nos setores:
+- Cartões de crédito e meios de pagamento (Visa / Caixa Econômica Federal — Super App Caixa)
+- Previdência privada e integrações financeiras (BrasilPrev / Pisys · PIX)
+- Gestão fiscal e orçamento público (SEFAZ-SC / SIGEF · PPA · LDO · LOA)
+- Compras e licitações públicas (TJSC · Betha Sistemas · Softplan · Lei 8.666/93 e 10.520/2002)
 - Integração com Tribunais de Contas (TCE-SC)
-- Cartões de crédito e meios de pagamento (Visa / Caixa Econômica Federal)
 
 ---
 
-## Contato
+## Contato & Disponibilidade
 
-Portfólio: [jeysel.dev](https://jeysel.dev)
-LinkedIn: [linkedin.com/in/jeyselpachecobastos](https://www.linkedin.com/in/jeyselpachecobastos/)
-E-mail: jeysel@gmail.com
+Disponível para projetos estratégicos, consultoria e posições CLT ou remotas em engenharia de requisitos, dados e arquitetura de fluxos com IA.
+
+- Portfólio e cases completos: [jeysel.dev](https://jeysel.dev)
+- LinkedIn: [linkedin.com/in/jeyselpachecobastos](https://www.linkedin.com/in/jeyselpachecobastos/)
