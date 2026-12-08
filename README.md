@@ -1,14 +1,16 @@
 # Jeysel Pacheco Bastos
 
-**Engenheiro de Requisitos Sênior & Dados · Especificação Verificável para IA (Forward-Deployed)** · Santa Catarina, Brasil
+**Analista de Requisitos Sênior & Dados · Especificação Verificável para IA** · Santa Catarina, Brasil
 
-Mais de 20 anos de carreira contínua em sistemas críticos, integrações e modelagem de dados. Transformo regras de negócio complexas e ambiguidade operacional em especificações verificáveis, modelos de dados confiáveis e fluxos com agentes de IA operando sob limites controlados em produção.
+Mais de 20 anos de carreira contínua em engenharia de requisitos, software e dados, com atuação em sistemas críticos, integrações e modelagem de dados. Transformo regras de negócio complexas e ambiguidade operacional em especificações verificáveis, modelos de dados confiáveis e fluxos com agentes de IA operando sob limites controlados em produção.
 
 Da descoberta no contexto real de negócio à entrega auditável em produção — conectando Engenharia de Requisitos, Spec-Driven Development (SDD), Engenharia de Dados e execução assistida por agentes.
 
 ---
 
 ## Como atuo na era da IA
+
+Gosto de trabalhar perto de quem vive o problema, no estilo forward-deployed. Nos meus projetos, públicos e privados, levanto a necessidade, escrevo histórias e especificações (SDD) e conduzo agentes de IA, em fluxo assistido, na implementação até a produção.
 
 - **Discovery & Regras de Negócio** — imersão no domínio, sistemas legados, integrações e restrições regulatórias para eliminar ambiguidade antes de escrever código.
 - **Especificação Verificável** — requisitos estruturados (EARS/BDD, SDD), critérios de aceite testáveis e escopo fechado legível por humanos e agentes.
@@ -23,34 +25,36 @@ Da descoberta no contexto real de negócio à entrega auditável em produção �
 
 **Engenharia & Modelagem de Dados** — dbt · SQL Avançado · Modelagem Dimensional (Star Schema, SCD 1/2/3) · Data Quality
 
-**Pipelines & Ingestão** — Airbyte · Airflow · ELT Moderno · Lakehouse · Docker
+**Pipelines & Ingestão** — ELT Moderno · Docker
 
-**Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Databricks · Terraform · Kubernetes (k3s) · CI/CD
+**Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Kubernetes (k3s) · CI/CD
 
 **Aplicações & Visualização** — Python · FastAPI · Django · PostgreSQL · ECharts
+
+**Formação & estudo · pós em Engenharia de Dados** — Databricks · Airbyte · Terraform
 
 ---
 
 ## Projetos & Cases em destaque
 
 ### [Agente com Limites Verificados](https://jeysel.dev/cases/agente-com-limites-verificados) · *Método & Arquitetura de Agentes*
-Fluxo autônomo de especificação e implementação com agentes de IA sob contenção estrita — privilégio mínimo, proxy de rede controlado, falha fechada, separação entre agente executor e agente validador e suíte automatizada de contenção e mutação antes de qualquer publicação.
+Fluxo assistido de especificação e implementação com agentes de IA sob contenção estrita — privilégio mínimo, proxy de rede controlado, falha fechada, separação entre agente executor e agente validador e suíte automatizada de contenção e mutação antes de qualquer publicação.
 
 `SDD` `AI Agents` `Guardrails` `Testes Automatizados`
 
 [ver case técnico →](https://jeysel.dev/cases/agente-com-limites-verificados)
 
-### [Especificação para Dois Leitores](https://jeysel.dev/cases/especificacao-para-dois-leitores) · *Engenharia de Requisitos para IA*
+### [Especificação para Dois Leitores](https://jeysel.dev/cases/especificacao-dois-leitores) · *Engenharia de Requisitos para IA*
 Estruturação de especificações que funcionam simultaneamente como contrato de negócio claro para stakeholders humanos e instrução inequívoca, testável e sem falsos positivos para agentes de IA.
 
 `Engenharia de Requisitos` `EARS` `BDD` `SDD`
 
-[ver case técnico →](https://jeysel.dev/cases/especificacao-para-dois-leitores)
+[ver case técnico →](https://jeysel.dev/cases/especificacao-dois-leitores)
 
 ### [Compras Públicas SC](https://github.com/jeysel/compras-publicas-sc)
 Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — ingestão, modelagem Star Schema com dbt, PostgreSQL, auditoria de qualidade e dashboard próprio (FastAPI + ECharts).
 
-82.568 contratos (2016–2026) · R$ 52,67 bi auditados · modelagem dimensional em produção
+82.568 contratos · 12.454 fornecedores · 190 órgãos (2016–2026, ref. 06/12/2026) · R$ 52,67 bi auditados · modelagem dimensional em produção
 
 `dbt` `PostgreSQL` `FastAPI` `Star Schema`
 
@@ -92,18 +96,18 @@ Portal de aluguel de temporada em produção (Praia da Pinheira/SC) com pipeline
 
 ## Domínio de negócio
 
-Mais de 20 anos em sistemas críticos e ambientes regulados nos setores:
-- Cartões de crédito e meios de pagamento (Visa / Caixa Econômica Federal — Super App Caixa)
-- Previdência privada e integrações financeiras (BrasilPrev / Pisys · PIX)
+Mais de 20 anos em engenharia de requisitos, software e dados, com atuação em sistemas críticos e ambientes regulados nos setores:
+- Cartões de crédito e meios de pagamento
+- Previdência privada e integrações financeiras (Pisys · PIX)
 - Gestão fiscal e orçamento público (SEFAZ-SC / SIGEF · PPA · LDO · LOA)
 - Compras e licitações públicas (TJSC · Betha Sistemas · Softplan · Lei 8.666/93 e 10.520/2002)
 - Integração com Tribunais de Contas (TCE-SC)
 
 ---
 
-## Contato & Disponibilidade
+## Contato
 
-Disponível para projetos estratégicos, consultoria e posições CLT ou remotas em engenharia de requisitos, dados e arquitetura de fluxos com IA.
+Vamos conversar?
 
 - Portfólio e cases completos: [jeysel.dev](https://jeysel.dev)
 - LinkedIn: [linkedin.com/in/jeyselpachecobastos](https://www.linkedin.com/in/jeyselpachecobastos/)
