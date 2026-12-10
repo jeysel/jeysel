@@ -63,7 +63,7 @@ Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — inges
 [ver dashboard →](https://contratos-sc.jeysel.dev)
 
 ### [Weather Analytics](https://github.com/jeysel-dev/weather-analytics)
-Pipeline de dados meteorológicos da API Open-Meteo, com dashboard próprio (FastAPI + ECharts). Série diária desde janeiro/2021 para os 295 municípios de SC — mais de 580 mil registros diários e 6,5 milhões de registros horários.
+Pipeline de dados meteorológicos da API Open-Meteo, com dashboard próprio (FastAPI + ECharts), para os 295 municípios de SC — série diária desde janeiro/2021 e horária desde janeiro/2024.
 
 `dbt` `BigQuery` `FastAPI` `Docker`
 
