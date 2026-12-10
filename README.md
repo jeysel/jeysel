@@ -90,9 +90,11 @@ Portal de aluguel de temporada em produção (Praia da Pinheira/SC) com pipeline
 
 - Certified Scrum Product Owner® (CSPO®) — Scrum Alliance (2026)
 - Certificação Analytics Engineer — Indicium AI (2026)
-- Certified Professional for Requirements Engineering (CPRE-FL) — IREB
-- Pós-Graduação em Engenharia de Dados (424h) — Faculdade Facint / Data Science Academy
-- Pós-Graduação em Gerenciamento de Projetos — Senac SC / PMI
+- Certified Professional for Requirements Engineering (CPRE-FL) — IREB (2016)
+- Pós-Graduação em Engenharia de Dados (424h) — Faculdade Facint / Data Science Academy (2024–2025)
+- Pós-Graduação em Gerenciamento de Projetos — Senac SC / PMI (2010–2011)
+- Curso Superior em Tecnologia da Informação — Senac SC (2007–2009)
+- Técnico em Programação e Desenvolvimento de Sistemas — Senac SC (2002–2003)
 
 ---
 
