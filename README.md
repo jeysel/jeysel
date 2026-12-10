@@ -54,7 +54,9 @@ Estruturação de especificações que funcionam simultaneamente como contrato d
 ### [Compras Públicas SC](https://github.com/jeysel/compras-publicas-sc)
 Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — ingestão, modelagem Star Schema com dbt, PostgreSQL, auditoria de qualidade e dashboard próprio (FastAPI + ECharts).
 
-82.568 contratos · 12.454 fornecedores · 190 órgãos (2016–2026, ref. 06/12/2026) · R$ 52,67 bi auditados · modelagem dimensional em produção
+80 mil+ contratos públicos desde 2016 · números atualizados no [dashboard](https://contratos-sc.jeysel.dev) · modelagem dimensional em produção
+
+[![contratos públicos SC](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcontratos-sc.jeysel.dev%2Fapi%2Fv1%2Fkpis-resumo&query=%24.total_contratos&label=contratos%20p%C3%BAblicos%20SC&color=1F4E79&cacheSeconds=21600)](https://contratos-sc.jeysel.dev)
 
 `dbt` `PostgreSQL` `FastAPI` `Star Schema`
 
