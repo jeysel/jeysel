@@ -54,9 +54,7 @@ Estruturação de especificações que funcionam simultaneamente como contrato d
 [ver case técnico →](https://jeysel.dev/cases/especificacao-dois-leitores)
 
 ### [Compras Públicas SC](https://github.com/jeysel/compras-publicas-sc)
-Pipeline end-to-end de Analytics Engineering sobre contratos públicos do Estado de SC — modelagem `staging → intermediate → marts` com dbt (testes de dados, `sqlfluff`, linhagem publicada), PostgreSQL e dashboard próprio (TypeScript + ECharts), com API e ingestão em Go 1.26 pela eficiência: binário compilado estático, imagem distroless com menor superfície de ataque e menor uso de recursos. API antes → depois da migração, medida em 12/12/2026 (local, 1 CPU, imagens do GHCR): imagem 261,4 → 19,4 MB descomprimida; memória ociosa 46,4 → 3,7 MiB.
-
-80 mil+ contratos públicos desde 2016 · R$ 52 bi+ auditados · números atualizados no [dashboard](https://contratos-sc.jeysel.dev) · deploy GitOps em k3s + Argo CD
+Contratos públicos de SC desde 2016 em dbt e PostgreSQL; API e ingestão em Go, binário estático em imagem distroless. Na API, imagem 92% menor que a versão em Python e 25 MiB por réplica em produção.
 
 [![contratos públicos SC](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcontratos-sc.jeysel.dev%2Fapi%2Fv1%2Fkpis-resumo&query=%24.total_contratos&label=contratos%20p%C3%BAblicos%20SC&color=1F4E79&cacheSeconds=21600)](https://contratos-sc.jeysel.dev)
 
@@ -65,7 +63,7 @@ Pipeline end-to-end de Analytics Engineering sobre contratos públicos do Estado
 [ver dashboard →](https://contratos-sc.jeysel.dev)
 
 ### [Weather Analytics](https://github.com/jeysel/weather-analytics)
-Pipeline de Analytics Engineering sobre dados meteorológicos da Open-Meteo para os 295 municípios de SC (série diária desde janeiro/2021 e horária desde janeiro/2024), modelados em dbt + BigQuery com marts particionados e pré-agregados (`GROUPING SETS`, poda de partição), com API e ingestão em Go 1.26 pela eficiência: binário compilado estático, imagem distroless com menor superfície de ataque e menor uso de recursos. API antes → depois da migração, medida em 12/12/2026 (local, 1 CPU, imagens do GHCR): imagem 242,4 → 31,8 MB descomprimida; memória ociosa 60 → 8,6 MiB.
+Clima diário dos 295 municípios de SC em dbt e BigQuery; API e ingestão em Go, binário estático em imagem distroless. Na API, imagem 87% menor que a versão em Python e 10 MiB em produção.
 
 `dbt` `BigQuery` `SQL` `Go` `ECharts` `Kubernetes`
 
