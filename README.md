@@ -25,11 +25,11 @@ Gosto de trabalhar perto de quem vive o problema, no estilo forward-deployed. No
 
 **Engenharia & Modelagem de Dados** — dbt · SQL Avançado · Modelagem Dimensional (Star Schema, SCD 1/2/3) · Data Quality
 
-**Pipelines & Ingestão** — ELT Moderno · Docker
+**Pipelines & Ingestão** — ELT Moderno · Go (CLIs de ingestão) · Docker
 
 **Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Kubernetes (k3s) · CI/CD
 
-**Aplicações & Visualização** — Python · FastAPI · Django · PostgreSQL · ECharts
+**Aplicações & Visualização** — Go (Golang) · Python · FastAPI · Django · PostgreSQL · TypeScript · ECharts
 
 **Formação & estudo · pós em Engenharia de Dados** — Databricks · Airbyte · Terraform
 
@@ -52,13 +52,13 @@ Estruturação de especificações que funcionam simultaneamente como contrato d
 [ver case técnico →](https://jeysel.dev/cases/especificacao-dois-leitores)
 
 ### [Compras Públicas SC](https://github.com/jeysel/compras-publicas-sc)
-Pipeline completo sobre 10 anos de contratos públicos do Estado de SC — ingestão, modelagem Star Schema com dbt, PostgreSQL, auditoria de qualidade e dashboard próprio (FastAPI + ECharts).
+Pipeline end-to-end de Analytics Engineering sobre contratos públicos do Estado de SC — modelagem `staging → intermediate → marts` com dbt (110+ testes de dados, `sqlfluff`, linhagem publicada), PostgreSQL e dashboard próprio (TypeScript + ECharts). Camadas de ingestão e serving migradas de Python/FastAPI para **Go 1.24** a partir de um `OOMKilled` medido em produção: imagem da API de 372 MB → 27,5 MB (−92,6%) e ~8 MiB de RAM em streaming.
 
-80 mil+ contratos públicos desde 2016 · números atualizados no [dashboard](https://contratos-sc.jeysel.dev) · modelagem dimensional em produção
+80 mil+ contratos públicos desde 2016 · R$ 52 bi+ auditados · números atualizados no [dashboard](https://contratos-sc.jeysel.dev) · deploy GitOps em k3s + Argo CD
 
 [![contratos públicos SC](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcontratos-sc.jeysel.dev%2Fapi%2Fv1%2Fkpis-resumo&query=%24.total_contratos&label=contratos%20p%C3%BAblicos%20SC&color=1F4E79&cacheSeconds=21600)](https://contratos-sc.jeysel.dev)
 
-`dbt` `PostgreSQL` `FastAPI` `Star Schema`
+`dbt` `SQL` `PostgreSQL` `Go` `Star Schema` `Data Quality`
 
 [ver dashboard →](https://contratos-sc.jeysel.dev)
 
