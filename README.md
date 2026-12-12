@@ -63,9 +63,9 @@ Pipeline end-to-end de Analytics Engineering sobre contratos públicos do Estado
 [ver dashboard →](https://contratos-sc.jeysel.dev)
 
 ### [Weather Analytics](https://github.com/jeysel-dev/weather-analytics)
-Pipeline de dados meteorológicos da API Open-Meteo, com dashboard próprio (FastAPI + ECharts), para os 295 municípios de SC — série diária desde janeiro/2021 e horária desde janeiro/2024.
+Pipeline de Analytics Engineering sobre dados meteorológicos da Open-Meteo para os 295 municípios de SC (série diária desde janeiro/2021 e horária desde janeiro/2024), modelados em dbt + BigQuery com marts particionados e pré-agregados (`GROUPING SETS`, poda de partição). Ingestão e Serving API migradas de Python/FastAPI para **Go 1.26** com imagem distroless: 347 MB → 40,8 MB (−88,2%) e RAM em produção de 86 para ~8 MiB.
 
-`dbt` `BigQuery` `FastAPI` `Docker`
+`dbt` `BigQuery` `SQL` `Go` `ECharts` `Kubernetes`
 
 [ver dashboard →](https://weather.jeysel.dev/)
 
