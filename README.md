@@ -25,13 +25,15 @@ Gosto de trabalhar perto de quem vive o problema, no estilo forward-deployed. No
 
 **Engenharia & Modelagem de Dados** — dbt · SQL Avançado · Modelagem Dimensional (Star Schema, SCD 1/2/3) · Data Quality
 
-**Pipelines & Ingestão** — ELT Moderno · Go (CLIs de ingestão) · Docker
+**Pipelines & Ingestão** — ELT Moderno · Docker
 
 **Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Kubernetes (k3s) · CI/CD
 
-**Aplicações & Visualização** — Go (Golang) · Python · FastAPI · Django · PostgreSQL · TypeScript · ECharts
+**Aplicações & Visualização** — Python · FastAPI · Django · PostgreSQL · TypeScript · ECharts
 
 **Formação & estudo · pós em Engenharia de Dados** — Databricks · Airbyte · Terraform
+
+**Go** — em estudo; projetos implementados por agentes sob minha especificação
 
 ---
 
@@ -52,7 +54,7 @@ Estruturação de especificações que funcionam simultaneamente como contrato d
 [ver case técnico →](https://jeysel.dev/cases/especificacao-dois-leitores)
 
 ### [Compras Públicas SC](https://github.com/jeysel/compras-publicas-sc)
-Pipeline end-to-end de Analytics Engineering sobre contratos públicos do Estado de SC — modelagem `staging → intermediate → marts` com dbt (110+ testes de dados, `sqlfluff`, linhagem publicada), PostgreSQL e dashboard próprio (TypeScript + ECharts). Camadas de ingestão e serving migradas de Python/FastAPI para **Go 1.24** a partir de um `OOMKilled` medido em produção: imagem da API de 372 MB → 27,5 MB (−92,6%) e ~8 MiB de RAM em streaming.
+Pipeline end-to-end de Analytics Engineering sobre contratos públicos do Estado de SC — modelagem `staging → intermediate → marts` com dbt (testes de dados, `sqlfluff`, linhagem publicada), PostgreSQL e dashboard próprio (TypeScript + ECharts), com API e ingestão em Go 1.26 pela eficiência: binário compilado estático, imagem distroless com menor superfície de ataque e menor uso de recursos. Medido em 12/12/2026, antes → depois da migração da API: imagem 261,4 MB → 19,4 MB descomprimida (publicada no GHCR); memória ociosa 46,4 MiB → 3,7 MiB (local, 30 s após subir, 1 CPU, limite de 512 MiB).
 
 80 mil+ contratos públicos desde 2016 · R$ 52 bi+ auditados · números atualizados no [dashboard](https://contratos-sc.jeysel.dev) · deploy GitOps em k3s + Argo CD
 
@@ -62,8 +64,8 @@ Pipeline end-to-end de Analytics Engineering sobre contratos públicos do Estado
 
 [ver dashboard →](https://contratos-sc.jeysel.dev)
 
-### [Weather Analytics](https://github.com/jeysel-dev/weather-analytics)
-Pipeline de Analytics Engineering sobre dados meteorológicos da Open-Meteo para os 295 municípios de SC (série diária desde janeiro/2021 e horária desde janeiro/2024), modelados em dbt + BigQuery com marts particionados e pré-agregados (`GROUPING SETS`, poda de partição). Ingestão e Serving API migradas de Python/FastAPI para **Go 1.26** com imagem distroless: 347 MB → 40,8 MB (−88,2%) e RAM em produção de 86 para ~8 MiB.
+### [Weather Analytics](https://github.com/jeysel/weather-analytics)
+Pipeline de Analytics Engineering sobre dados meteorológicos da Open-Meteo para os 295 municípios de SC (série diária desde janeiro/2021 e horária desde janeiro/2024), modelados em dbt + BigQuery com marts particionados e pré-agregados (`GROUPING SETS`, poda de partição), com API e ingestão em Go 1.26 pela eficiência: binário compilado estático, imagem distroless com menor superfície de ataque e menor uso de recursos. Medido em 12/12/2026, antes → depois da migração da API: imagem 242,4 MB → 31,8 MB descomprimida (publicada no GHCR); memória ociosa 60 MiB → 8,6 MiB (local, 30 s após subir, 1 CPU).
 
 `dbt` `BigQuery` `SQL` `Go` `ECharts` `Kubernetes`
 
@@ -82,7 +84,6 @@ Portal de aluguel de temporada em produção (Praia da Pinheira/SC) com pipeline
 
 - **[Desafio Indicium](https://github.com/jeysel/desafio_indicium)** — projeto final da certificação Analytics Engineer pela Indicium.ai (dbt Cloud, Databricks, Star Schema, staging → intermediate → marts, testes de qualidade).
 - **[Data Warehouse Dimensional](https://github.com/jeysel/data-warehouse)** — Star Schema, SCD Tipo 2/3, ETL automatizado via Stored Procedures, PostgreSQL + Docker.
-- **SSO** — autenticação centralizada própria para o ecossistema de projetos (FastAPI, JWT, TOTP/MFA, Nginx `auth_request`).
 
 ---
 
