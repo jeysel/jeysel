@@ -29,11 +29,9 @@ Gosto de trabalhar perto de quem vive o problema, no estilo forward-deployed. No
 
 **Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Kubernetes (k3s) · CI/CD
 
-**Aplicações & Visualização** — Python · FastAPI · Django · PostgreSQL · TypeScript · ECharts
+**Aplicações** — Python · FastAPI · Django (Aluguel Pinheira, construído à mão) · Go (stack atual dos projetos de dados; implementação por agentes sob minha especificação e revisão) · PostgreSQL · TypeScript · ECharts
 
 **Formação & estudo · pós em Engenharia de Dados** — Databricks · Airbyte · Terraform
-
-**Go** — em estudo; projetos implementados por agentes sob minha especificação
 
 ---
 
@@ -63,7 +61,7 @@ Contratos públicos de SC desde 2016 em dbt e PostgreSQL; API e ingestão em Go,
 [ver dashboard →](https://contratos-sc.jeysel.dev)
 
 ### [Weather Analytics](https://github.com/jeysel/weather-analytics)
-Clima diário dos 295 municípios de SC em dbt e BigQuery; API e ingestão em Go, binário estático em imagem distroless. Na API, imagem 87% menor que a versão em Python e 10 MiB em produção.
+Clima diário e horário dos 295 municípios de SC em dbt e BigQuery; API e ingestão em Go, binário estático em imagem distroless. Na API, imagem 87% menor que a versão em Python e 10 MiB em produção.
 
 `dbt` `BigQuery` `SQL` `Go` `ECharts` `Kubernetes`
 
