@@ -29,7 +29,7 @@ Gosto de trabalhar perto de quem vive o problema, no estilo forward-deployed. No
 
 **Cloud & Infraestrutura** — AWS (S3 · CloudFront · Secrets Manager · IAM) · GCP (BigQuery) · Kubernetes (k3s) · CI/CD
 
-**Aplicações** — Python · FastAPI · Django (Aluguel Pinheira, construído à mão) · Go (stack atual dos projetos de dados; implementação por agentes sob minha especificação e revisão) · PostgreSQL · TypeScript · ECharts
+**Aplicações** — Python · FastAPI · Django (Aluguel Pinheira, construído à mão) · Go (stack atual dos projetos de dados e do Corebase; implementação por agentes sob minha especificação e revisão) · PostgreSQL · TypeScript · ECharts
 
 **Formação & estudo · pós em Engenharia de Dados** — Databricks · Airbyte · Terraform
 
